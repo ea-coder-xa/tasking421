@@ -1,0 +1,14 @@
+name,maxConcurrentConnections,baseResponseTimeMs,priorityWeight
+WebServer-1,100,50,1.5
+WebServer-2,80,60,1.2
+WebServer-3,120,45,1.0
+ApiServer-1,50,80,2.0
+ApiServer-2,60,70,1.8
+CacheServer-1,200,20,0.8
+CacheServer-2,180,25,0.9
+DatabaseServer-1,30,200,3.0
+DatabaseServer-2,25,250,2.5
+FileServer-1,40,100,1.1
+FileServer-2,35,110,1.0
+ComputeNode-1,20,300,2.2
+ComputeNode-2,15,350,2.0
